@@ -1,0 +1,5 @@
+- [Implementing Regular Expressions](https://swtch.com/~rsc/regexp/) by Russ Cox
+- [wregex - How Regular Expression Engines Work](http://wstoop.co.za/wregex.php) by Werner
+- [NFAs with Tagged Transitions](https://laurikari.net/ville/spire2000-tnfa.pdf) by Ville Laurikari
+- [Efficiently extracting full parse trees using regular expressions with capture groups](https://pdfs.semanticscholar.org/2b6d/335b0fa8738b6c238009cec139d09ccec95d.pdf) by Niko Schwarz, Aaron Karper, and Oscar Nierstrasz
+- The webpages at http://www.regular-expressions.info, such as the one at [Regular Expression Basic Syntax Reference](http://www.regular-expressions.info/reference.html) provided some insight.
